@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nguyen Thi Kim Ngan | UED Student & Soccer Fan</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Syncopate:wght@700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Style -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Canvas for soccer particles -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Glassmorphic Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">NGAN<span>10</span></a>
+            <div class="nav-menu-toggle" id="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#hero" class="nav-item active">Home</a></li>
+                <li><a href="#about" class="nav-item">About</a></li>
+                <li><a href="#neymar" class="nav-item">Neymar Fan Zone</a></li>
+                <li><a href="#contact" class="nav-item">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero" class="hero-section" style="background-image: linear-gradient(180deg, rgba(10, 10, 15, 0.4) 0%, rgba(10, 10, 15, 0.95) 100%), url('assets/hero-bg.jpg');">
+        <div class="hero-content">
+            <div class="badge neon-glow"><i class="fa-solid fa-graduation-cap"></i> UED Student</div>
+            <h1 class="hero-title">Nguyen Thi Kim Ngan</h1>
+            <p class="hero-subtitle">University Student • Passionate Soccer Enthusiast • Inspired by Neymar JR</p>
+            <div class="hero-btns">
+                <a href="#about" class="btn btn-primary">Explore My World <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="#neymar" class="btn btn-secondary">Neymar Zone <i class="fa-regular fa-star"></i></a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="mouse-icon">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Who I Am</span>
+                <h2 class="section-title">About Me</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-card glass-card">
+                    <div class="card-icon"><i class="fa-solid fa-university"></i></div>
+                    <h3>UED Student</h3>
+                    <p>I am currently pursuing my education at <strong>UED</strong> (University of Education). I love learning, collaborating with peers, and developing skills to build a bright future. The academic journey keeps me sharp, curious, and constantly growing.</p>
+                </div>
+                <div class="about-card glass-card">
+                    <div class="card-icon"><i class="fa-solid fa-soccer-ball"></i></div>
+                    <h3>Soccer Enthusiast</h3>
+                    <p>Soccer is more than just a game to me; it's a way of life! I love the adrenaline, the tactical brilliance, and the joy of watching players express themselves on the pitch. It has taught me the value of perseverance, precision, and passion.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Neymar JR Fan Zone -->
+    <section id="neymar" class="neymar-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">My Inspiration</span>
+                <h2 class="section-title">Neymar JR Fan Zone</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="neymar-grid">
+                <!-- Player Card -->
+                <div class="neymar-card glass-card">
+                    <div class="player-img-container">
+                        <img src="assets/neymar-art.jpg" alt="Neymar JR stylized artwork" class="player-img">
+                        <div class="jersey-number">10</div>
+                    </div>
+                    <div class="player-info">
+                        <h3>Neymar da Silva Santos Júnior</h3>
+                        <p class="role">Brazilian Football Magician</p>
+                        <div class="stats-grid">
+                            <div class="stat-box">
+                                <span class="stat-num" data-target="400">0</span>
+                                <span class="stat-label">Career Goals</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-num" data-target="250">0</span>
+                                <span class="stat-label">Assists</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-num" data-target="100">0</span>
+                                <span class="stat-label">Magic %</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fan Info & Interactive Quotes -->
+                <div class="fan-details">
+                    <div class="fan-text glass-card">
+                        <h3>Why I Admire Neymar</h3>
+                        <p>Neymar Jr represents pure joy, creativity, and self-expression on the football pitch. His signature dribbles, audacious flair, and ability to turn any game into art inspires me to bring the same creativity and boldness into my studies at UED and daily life. No matter how tough the pressure is, he always plays with a smile.</p>
+                    </div>
+
+                    <!-- Quotes Slider -->
+                    <div class="quotes-slider glass-card">
+                        <div class="slider-container">
+                            <div class="quote-slide active">
+                                <i class="fa-solid fa-quote-left quote-icon"></i>
+                                <p class="quote-text">"The secret is to believe in your dreams; in your potential. That you can be like your star, keep searching, keep believing, don't lose faith in yourself."</p>
+                                <span class="quote-author">— Neymar JR</span>
+                            </div>
+                            <div class="quote-slide">
+                                <i class="fa-solid fa-quote-left quote-icon"></i>
+                                <p class="quote-text">"I just want to be the best player in the world, and help my team to win."</p>
+                                <span class="quote-author">— Neymar JR</span>
+                            </div>
+                            <div class="quote-slide">
+                                <i class="fa-solid fa-quote-left quote-icon"></i>
+                                <p class="quote-text">"There is no pressure when you are making a dream come true."</p>
+                                <span class="quote-author">— Neymar JR</span>
+                            </div>
+                        </div>
+                        <div class="slider-dots">
+                            <span class="dot active" data-index="0"></span>
+                            <span class="dot" data-index="1"></span>
+                            <span class="dot" data-index="2"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Let's Connect</span>
+                <h2 class="section-title">Get in Touch</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="contact-container glass-card">
+                <form id="contact-form" class="contact-form" onsubmit="event.preventDefault(); alert('Thank you for reaching out, Ngan will get back to you soon!');">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" required placeholder="Neymar JR">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" required placeholder="neymarjr@psg.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" rows="5" required placeholder="Let's play some soccer or talk about UED!"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit">
+                        Send Message <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Nguyen Thi Kim Ngan. Made with passion & soccer magic <i class="fa-solid fa-soccer-ball fa-spin"></i>.</p>
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
